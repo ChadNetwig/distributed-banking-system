@@ -121,19 +121,27 @@ pip install grpcio grpcio-tools
 ```
 
 ### 2. Start branch servers
+```bash
 python server.py input.json
+```
 
 ### 3. Run the client to send customer requests
+```bash
 python client.py input.json
+```
 
 ### 4. Check generated output
-
+```bash
 Logs written to output.json
+```
 
 ### 5. Run checkers to validate logical clocks
+```bash
 python checker_part_1.py test_1.json
 python checker_part_2.py test_2.json
 python checker_part_3.py test_3.json
+```
+
 ---
 
 ## ⚠️ Important Notes
